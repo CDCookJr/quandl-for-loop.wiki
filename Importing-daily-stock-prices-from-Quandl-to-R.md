@@ -1,0 +1,9 @@
+The objective is to import daily stock prices from the Quandl database to R in order to perform further analysis.
+
+quandl.com is an online database with many free and paid data repositories. I have a key to the Quandl databases which enables API calls to pull data from their servers.
+
+In this case, about 50 ticker symbols are involved with 5 x 43 data frame for each symbol. A single API call from R to Quandl with one ticker returns a 5 x 43 data frame. The date range for prices of the set of 50 tickers is the same for each ticker.
+
+In order to collect the data for 50 tickers, I believe a loop is the best method to complete the task of importing daily price data.
+
+The code for the working Quandl data call is here. This call returns daily AAPL pricing data for the date range specified: 
