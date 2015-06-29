@@ -7,7 +7,9 @@ In this case, about 50 ticker symbols are involved with 5 x 43 data frame for ea
 In order to collect the data for 50 tickers, I believe a loop is the best method to complete the task of importing daily price data.
 
 The code for the working Quandl data call is here. This call returns daily AAPL pricing data for the date range specified.
-```temp.table<-Quandl("GOOG/NASDAQ_AAPL", collapse="daily", start_date="2011-03-29", end_date="2011-05-29", authcode=“**my_auth_code**”)```
+```
+temp.table<-Quandl("GOOG/NASDAQ_AAPL", collapse="daily", start_date="2011-03-29", end_date="2011-05-29", authcode=“**my_auth_code**”)
+```
 
 I have attempted to write a loop to collect the daily pricing data for my selected 50 tickers, however the format of the returned data is different that what I would like. Keep in mind:
 * I have searched stack overflow and similar for answers. There probably was an answer but I was unable to understand it.
