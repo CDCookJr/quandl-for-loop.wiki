@@ -15,5 +15,10 @@ I have attempted to write a loop to collect the daily pricing data for my select
 * The data size in question is smaller so a working loop is good and efficient working loop is better
 * I probably have a misunderstanding about loops, R, vectorized operations that holds me back from completing this loop. Hopefully this misunderstanding will get cleared up.
 
-The steps completed this far are as follows.
-Get a vector of 50 stock symbols. TICK.S is the name of the vector
+The steps completed this far are as follows:
+
+>Get a vector of 50 stock symbols. TICK.S is the name of the vector. `NASDAQ_FUNC` is the first ticker in the list.
+>Write a function named Quandl_Call_G to do the API call 
+```Quandl_Call_G<-function(i){
+  temp.table<-Quandl(paste("GOOG/", (i),sep=""), collapse="daily", start_date="2011-03-29", end_date="2011-05-29", authcode="CnGzeJb1yNqFQ1Goi-cM")
+}```
