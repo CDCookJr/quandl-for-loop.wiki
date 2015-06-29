@@ -18,10 +18,25 @@ I have attempted to write a loop to collect the daily pricing data for my select
 The steps completed this far are as follows:
 
 Get a vector of 50 stock symbols. TICK.S is the name of the vector. `NASDAQ_FUNC` is the first ticker in the list.
+
 Write a function named Quandl_Call_G to do the API call.
  
 ``` 
 Quandl_Call_G<-function(i){
   temp.table<-Quandl(paste("GOOG/", (i),sep=""), collapse="daily", start_date="2011-03-29", end_date="2011-05-29", authcode="**my_auth_code**")
+}
+```
+
+Write the loop and test with a single ticker. The ticker symbol needs to be added in a new column to the daily pricing data retrieved from Quandl since there is no other way to identify the data. This loop has an "error trap" in the first part with the `"try"` and `"if(class....next`. This error trap is used in case Quandl has zero data for the ticker symbol for which we would like the data. In the case of these 50 tickers, I know that Quandl has data for the 50 tickers and will return only data and zero errors for the tickers so the error trap is unneeded. I kept it in this case since the loop should still work with the error trap.
+
+```
+# pre-allocate price table
+price<-data.frame()
+## loop with error trap
+for(i in TICK.S){
+  temp.table<-try(Quandl_Call_G(i), silent=T);
+  if(class(temp.table)=="try-error") next;
+  temp.table2<-cbind(temp.table, (i)) # adds ticker to daily pricing data
+  price<-rbind.fill(price,temp.table2)
 }
 ```
