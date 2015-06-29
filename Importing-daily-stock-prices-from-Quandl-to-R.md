@@ -55,4 +55,21 @@ The resulting data frame for one ticker is exactly what I need.
 (row #)|DATE|OPEN|HIGH|LOW|CLOSE|VOLUME|TICKER
 |---|---|---|---|---|---|---|---
 1|2011-05-27|5.40|5.54|5.27|5.35|6978|NASDAQ_FUNC
-2|2011-05-20|and so on..
+2|2011-05-20|and so on.. through 42 rows
+
+
+I would like to stack the rest of the information "under" the first set of records so the resulting `price` data frame has 7 columns (plus row numbers).
+
+When I run the loop with two (or 50) tickers, it misbehaves!  
+The price table goes to 0 obs of 0 variables.
+The `temp.table2` has data but it is in a different form than I would like.
+It pulls the data but adds it across rather than under and the column headings change too.
+Here is the sample data frame from the two ticker loop. 
+
+(row #)|DATE|GOOG.NASDAQ_FUNC - Open|GOOG.NASDAQ_FUNC - High|GOOG.NASDAQ_FUNC - Low|GOOG.NASDAQ_FUNC - Close|GOOG.NASDAQ_FUNC - Volume|GOOG.NASDAQ_RMTI - Open|GOOG.NASDAQ_RMTI - High|GOOG.NASDAQ_RMTI - Low|GOOG.NASDAQ_RMTI - Close|GOOG.NASDAQ_RMTI - Volume
+|---|---|---|---|---|---|---|---|---|---|---|---
+1|2011-05-27|5.40|5.54|5.27|5.35|6978|14.34|15.22|14.30|14.94|247585
+2|2011-05-20|and so on.. through 42 rows
+
+Any suggestions on how to add the new block of data from the second ticker stacked "under" the first ticker?
+Thank you for your assistance!!... and let me know if you have any questions.
