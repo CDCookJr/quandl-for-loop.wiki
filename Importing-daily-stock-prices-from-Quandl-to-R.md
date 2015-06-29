@@ -45,7 +45,14 @@ For clarity, here is the code for the loop without the error trap.
 price<-data.frame()
 for(i in TICK.S){
   temp.table2<-Quandl_Call_G(i)
-  temp.table2$Ticker<-(i)
+  temp.table2$Ticker<-(i) # adds ticker to daily pricing data
   price<-rbind(price, temp.table2)
 }
 ```
+
+The resulting data frame for one ticker is exactly what I need.
+
+(row #)|DATE|OPEN|HIGH|LOW|CLOSE|VOLUME|TICKER
+|---|---|---|---|---|---|---|---
+1|2011-05-27|5.40|5.54|5.27|5.35|6978|NASDAQ_FUNC
+2|2011-05-20|and so on..
