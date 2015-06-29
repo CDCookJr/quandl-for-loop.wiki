@@ -17,8 +17,11 @@ I have attempted to write a loop to collect the daily pricing data for my select
 
 The steps completed this far are as follows:
 
->Get a vector of 50 stock symbols. TICK.S is the name of the vector. `NASDAQ_FUNC` is the first ticker in the list.
->Write a function named Quandl_Call_G to do the API call 
-```Quandl_Call_G<-function(i){
-  temp.table<-Quandl(paste("GOOG/", (i),sep=""), collapse="daily", start_date="2011-03-29", end_date="2011-05-29", authcode="CnGzeJb1yNqFQ1Goi-cM")
-}```
+Get a vector of 50 stock symbols. TICK.S is the name of the vector. `NASDAQ_FUNC` is the first ticker in the list.
+Write a function named Quandl_Call_G to do the API call.
+ 
+``` 
+Quandl_Call_G<-function(i){
+  temp.table<-Quandl(paste("GOOG/", (i),sep=""), collapse="daily", start_date="2011-03-29", end_date="2011-05-29", authcode="**my_auth_code**")
+}
+```
