@@ -79,4 +79,5 @@ Error in .subset2(x, i, exact = exact) : subscript out of bounds
 ```
 
 Any suggestions on how to add the new block of data from the second ticker stacked "under" the first ticker?
+
 Thank you for your assistance!!... and let me know if you have any questions.
