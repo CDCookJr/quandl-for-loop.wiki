@@ -40,3 +40,12 @@ for(i in TICK.S){
   price<-rbind.fill(price,temp.table2)
 }
 ```
+For clarity, here is the code for the loop without the error trap.
+```
+price<-data.frame()
+for(i in TICK.S){
+  temp.table2<-Quandl_Call_G(i)
+  temp.table2$Ticker<-(i)
+  price<-rbind(price, temp.table2)
+}
+```
