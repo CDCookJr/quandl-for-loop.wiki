@@ -93,3 +93,31 @@ Two ticker TICK.S vector (50 ticker vector is actual size).
  $ Exchange_Symbol: chr  "NASDAQ_FUNC" "NASDAQ_RMTI"
 ```
 
+And this is the result of the head(temp.table2). The info below is actually the table which wrapped around due to the display constraints of the console.
+Another view of the temp.table2 (single row) is in the above table embedded in this wiki. This embed allows scrolling across but only has a single row.
+
+```
+> head(temp.table2)
+         Date GOOG.NASDAQ_FUNC - Open GOOG.NASDAQ_FUNC - High GOOG.NASDAQ_FUNC - Low GOOG.NASDAQ_FUNC - Close
+43 2011-05-27                    5.40                    5.54                   5.27                     5.35
+42 2011-05-26                    5.51                    5.51                   5.26                     5.26
+41 2011-05-25                    5.63                    5.65                   5.54                     5.54
+40 2011-05-24                    5.80                    5.80                   5.55                     5.60
+39 2011-05-23                    5.67                    6.00                   5.67                     5.77
+38 2011-05-20                    5.02                    5.96                   5.02                     5.64
+   GOOG.NASDAQ_FUNC - Volume GOOG.NASDAQ_RMTI - Open GOOG.NASDAQ_RMTI - High GOOG.NASDAQ_RMTI - Low
+43                      6978                   14.34                   15.22                  14.30
+42                      4030                   14.06                   14.40                  14.06
+41                      3636                   14.00                   14.25                  13.83
+40                      5043                   14.00                   14.39                  13.68
+39                     15832                   13.94                   14.00                  13.33
+38                     14100                   13.68                   14.39                  13.50
+   GOOG.NASDAQ_RMTI - Close GOOG.NASDAQ_RMTI - Volume
+43                    14.94                    247585
+42                    14.33                     72355
+41                    14.06                    124024
+40                    13.98                    295918
+39                    13.92                    109981
+38                    14.09                    194574
+```
+ 
