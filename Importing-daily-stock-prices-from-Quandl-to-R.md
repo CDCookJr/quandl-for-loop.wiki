@@ -83,3 +83,13 @@ Error in .subset2(x, i, exact = exact) : subscript out of bounds
 Any suggestions on how to add the new block of data from the second ticker stacked "under" the first ticker?
 
 Thank you for your assistance!!... and let me know if you have any questions.
+
+# Additional Information
+
+Two ticker TICK.S vector (50 ticker vector is actual size). 
+```
+> str(TICK.S)
+'data.frame':	2 obs. of  1 variable:
+ $ Exchange_Symbol: chr  "NASDAQ_FUNC" "NASDAQ_RMTI"
+```
+
